@@ -1,0 +1,19 @@
+import {userNavigation} from "react-router-dom"
+export default function Navbar(){
+    return(
+        <nav className="navbar" aria-label="Main navigation">
+            <a className ="site-navbar-brand" href="/"></MyApp></a>
+            <div className="navbar-nav">
+                <NavLink to="/" className="nav-link">Home</NavLink>
+                <NavLink to="/about" className="nav-link">About</NavLink>
+                <NavLink to="/contact" className="nav-link">Contact</NavLink>
+            </div>
+        </nav>
+    )
+}
+let data = [
+  ( name: "iphone", price: 1000, image: "https://www.apple.com/v/iphone/home/ab/images/meta/iphone__d1t6x8zj0g2e_og.png" ),
+  ( name: "ipad", price: 800, image: "https://www.apple.com/v/ipad/home/ab/images/meta/ipad__d1t6x8zj0g2e_og.png" ),
+  ( name: "macbook", price: 1500, image: "https://www.apple.com/v/macbook/home/ab/images/meta/macbook__d1t6x8zj0g2e_og.png" )
+
+]
